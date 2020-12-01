@@ -30,3 +30,4 @@ Once the download is done, close the program.
 The game is stored in the folder "YourGame"
 > :warning: **Once the download progress is complete, Move the downloaded files to a different folder!**
 ### Enjoy your game!
+[latest]: https://github.com/mmvanheusden/DepotDownloaderGUI/releases/latest
