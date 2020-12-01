@@ -2,7 +2,7 @@
 ### With the following steps, you can download **any** version of Subnautica
 ***
 ### step 1:
-Download and unzip my program. (You can download it [Here][latest])
+Download and unzip my program. (You can download it [**Here**][latest])
 ### step 2:
 Run DepotDownloaderGUI.exe.
 ### step 3:
@@ -10,7 +10,7 @@ First enter your Steam credentials at "Username" and "Password" (Don't worry, it
 ### step 4:
 Click on "SteamDB Instant Search"
 ### step 5:
-Search for Subnautica and select it.
+Search for Subnautica and select it or go to [**This**][subnautica] page.
 ### step 6:
 Copy the App ID and paste it in the program at "App ID"
 ### step 7:
@@ -31,3 +31,4 @@ The game is stored in the folder "YourGame"
 > :warning: **Once the download progress is complete, Move the downloaded files to a different folder!**
 ### Enjoy your game!
 [latest]: https://github.com/mmvanheusden/DepotDownloaderGUI/releases/latest
+[subnautica]: https://steamdb.info/app/264710/
