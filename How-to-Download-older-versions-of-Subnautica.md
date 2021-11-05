@@ -11,7 +11,7 @@ First enter your Steam credentials at "Username" and "Password" (Don't worry, it
 ### step 4:
 Click on "SteamDB Instant Search"
 ### step 5:
-Search for Subnautica and select it or go to [**This**][subnautica] page.
+Search for Subnautica and select it or go [**here**][subnautica] if you are lazy.
 ### step 6:
 Copy the App ID and paste it in the program at "App ID"
 ### step 7:
@@ -28,8 +28,6 @@ Choose a Manifest(game version) of choice and copy its ID and paste it in the pr
 Click on "Start Download", a terminal will pop up and will show the download progress.
 ### step 13:
 Once the download is done, close the program.
-The game is stored in the folder "YourGame"
-> :warning: **Once the download progress is complete, Move the downloaded files to a different folder!**
 ### Enjoy your game!
-[latest]: https://github.com/mmvanheusden/DepotDownloaderGUI/releases/latest
+[latest]: https://github.com/mmvanheusden/SteamDepotDownloaderGUI/releases/latest
 [subnautica]: https://steamdb.info/app/264710/
