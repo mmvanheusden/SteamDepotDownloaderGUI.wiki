@@ -1,4 +1,3 @@
-## How to Download older versions of Subnautica
 By following these simple steps, you can download **any** version of Subnautica
 
 ![SteamDepotDownloaderGUI](https://github.com/mmvanheusden/SteamDepotDownloaderGUI/raw/master/screenshot.png)
@@ -29,5 +28,5 @@ By following these simple steps, you can download **any** version of Subnautica
 * step 12: Once the download is done, close the program.
 
 
-### Enjoy!
+Enjoy!
 [latest]: https://github.com/mmvanheusden/SteamDepotDownloaderGUI/releases/latest
